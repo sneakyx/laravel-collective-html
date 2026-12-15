@@ -1,6 +1,6 @@
 # LaravelCollective HTML
 
-Fork of [https://github.com/LaravelCollective/html](https://github.com/LaravelCollective/html) with support for **Laravel 11**.
+Fork of [https://github.com/LaravelCollective/html](https://github.com/LaravelCollective/html) with support for **Laravel 6 - 13**.
 
 ## Howto
 
