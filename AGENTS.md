@@ -4,7 +4,7 @@ Guidance for coding agents working on this repository.
 
 ## Project
 
-Fork of LaravelCollective/html (HTML & Form builders) kept in the original `Collective\Html` namespace for drop-in compatibility. Supports Laravel 6-13 on PHP >= 8.2 (Laravel 13 itself requires PHP >= 8.3).
+Fork of LaravelCollective/html (HTML & Form builders) kept in the original `Collective\Html` namespace for drop-in compatibility. Supports Laravel 11-13 on PHP >= 8.2 (Laravel 13 itself requires PHP >= 8.3).
 
 ## Commands
 
@@ -18,7 +18,7 @@ Tests bootstrap a raw Illuminate container (`phpunit.php`, Capsule); no full Lar
 
 - Everything (issues, docs, commits, PRs) in English.
 - Never rename the `Collective\Html` namespace - it is the compatibility promise of this fork.
-- Composer constraints are explicit OR-lists (`^6.0|^7.0|...`); extend the list for a new framework major instead of widening ranges.
+- Composer constraints are explicit OR-lists (`(^11.0|^12.0|...)`); extend the list for a new framework major instead of widening ranges; drop majors that are out of maintenance (Laravel 6-10 were removed in v2.0.0).
 - New framework major = minor version bump; the `version` field in composer.json is authoritative.
 - Tags, releases and the Packagist publish are done by the maintainer, not by agents.
 
